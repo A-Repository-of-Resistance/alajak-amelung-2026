@@ -191,10 +191,10 @@ a.kw-ref:hover .kw-num { background: #dee2e6; color: #343a40; }
 
 /* "Read more" box: shows the first lines, the rest on click */
 .readmore {
-  max-height: 9.5em;
+  max-height: 8em;
   overflow: hidden;
-  -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent);
-          mask-image: linear-gradient(to bottom, #000 55%, transparent);
+  -webkit-mask-image: linear-gradient(to bottom, #000 20%, transparent);
+          mask-image: linear-gradient(to bottom, #000 20%, transparent);
 }
 .readmore.open {
   max-height: none;
