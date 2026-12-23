@@ -211,3 +211,67 @@ a.kw-ref:hover .kw-num { background: #dee2e6; color: #343a40; }
   cursor: pointer;
 }
 .readmore-toggle:hover { text-decoration: underline; }
+
+/* Landing page: the introduction's card in the right margin (index.qmd) */
+.intro-card {
+  border-top: 3px solid #2e7d4f;
+  background: #f5f7f6;
+  padding: .75rem .9rem .6rem;
+  font-size: .9rem;
+}
+.intro-card { margin-bottom: 1.25rem; }
+.intro-card p { margin: 0 0 .4rem; }
+.intro-card-label { font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; color: #555; }
+.intro-card a { font-weight: 600; text-decoration: none; }
+.intro-card a:hover { text-decoration: underline; }
+
+/* Issue briefs page (issue-briefs.qmd): label line, title, authors, link */
+.brief-meta { font-size: .85em; color: #555; }
+.brief-title { font-weight: 700; }
+.brief-authors img { vertical-align: baseline; margin-left: .1em; }
+
+/* Chapter PDF buttons: View PDF (filled) and Download PDF (outline), in the
+   theme's primary colour, with softer corners and a gentle hover */
+.pdf-buttons { display: flex; flex-wrap: wrap; gap: .7rem; margin: 0 0 1.5rem; }
+.pdf-buttons .btn {
+  border-radius: .75rem;
+  padding: .5rem .9rem;
+  font-size: .85rem;
+  font-weight: 500;
+  letter-spacing: .01em;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .10);
+  transition: background-color .2s ease, color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+.pdf-buttons .btn i { margin-right: .35rem; opacity: .9; }
+.pdf-buttons .btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, .15);
+}
+.pdf-buttons .btn:active { transform: translateY(0); box-shadow: 0 1px 2px rgba(0, 0, 0, .10); }
+
+/* Book PDF link in the sidebar: a button with a label instead of a bare icon */
+.sidebar-tools-main { margin-top: 1.25rem !important; }
+.sidebar-header .sidebar-title { margin-bottom: .75rem !important; }
+.sidebar-tools-main a[href$=".pdf"] {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  text-decoration: none !important;
+  opacity: 1 !important;
+  background: var(--bs-primary);
+  color: #fff !important;
+  border-radius: .75rem;
+  padding: .3rem .85rem !important;
+  font-size: .85rem;
+  font-weight: 500;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .10);
+  transition: box-shadow .2s ease, transform .2s ease;
+}
+.sidebar-tools-main a[href$=".pdf"]::after {
+  content: "Book PDF";
+  margin-left: .45rem;
+}
+.sidebar-tools-main a[href$=".pdf"]:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, .15);
+}
